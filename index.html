@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>咨询服务</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(135deg, #87CEEB 0%, #E0F6FF 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Microsoft YaHei', sans-serif;
+        }
+        .container {
+            width: 100%;
+            max-width: 400px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: #1a1a2e;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header-left {
+            font-size: 14px;
+            color: #a0a0a0;
+        }
+        .header-center {
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .header-right {
+            font-size: 20px;
+            cursor: pointer;
+        }
+        .content {
+            padding: 20px;
+        }
+        .company-name {
+            text-align: center;
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        .company-info {
+            text-align: center;
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        .banner {
+            background: linear-gradient(135deg, #e63946 0%, #d62828 100%);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+        .banner-title {
+            font-size: 32px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        .address {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.6;
+            text-align: center;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 8px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            font-size: 15px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+        .form-group input:focus {
+            outline: none;
+            border-color: #4a90d9;
+        }
+        .form-group input::placeholder {
+            color: #999;
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            background: #4a90d9;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .submit-btn:hover {
+            background: #3a7bc8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-left">易企秀</div>
+            <div class="header-center">未命名长页面</div>
+            <div class="header-right">⋮</div>
+        </div>
+        <div class="content">
+            <div class="company-name">遂宁市开发区兴泰教育信息咨询服务部</div>
+            <div class="company-info">推广内容：咨询服务——信息咨询</div>
+            <div class="company-info">推广内容：咨询服务——信息咨询</div>
+            <div class="banner">
+                <div class="banner-title">咨询服务</div>
+            </div>
+            <div class="address">
+                四川省遂宁市开发区南兴街科力公寓1栋底层8号门面
+            </div>
+            <div class="form-group">
+                <label>姓名</label>
+                <input type="text" placeholder="姓名">
+            </div>
+            <div class="form-group">
+                <label>电话</label>
+                <input type="tel" placeholder="电话">
+            </div>
+            <button class="submit-btn">提交</button>
+        </div>
+    </div>
+</body>
+</html>
